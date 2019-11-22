@@ -1,1 +1,1 @@
-Welcome to the addressparser wiki! **BY: MOHAMMED ISRAIL**
+Welcome to the addressparser wiki!
